@@ -26,5 +26,19 @@
 			  "recordId": "$Items.PDS_Id",
 		  },
 	  },
-  }                      
+  },
+	// Delete
+  {
+	type: 'crt.MenuItem',
+	caption: 'DataGrid.RowToolbar.Delete',
+	icon: 'edit-row-action',
+	disabled: "$Items.PrimaryModelMode | crt.IsEqual : 'create'",
+	clicked: {
+		request: 'crt.DeleteRecordRequest',
+		params: {
+			"itemsAttributeName": "Items",
+			"recordId": "$Items.PDS_Id"
+		}
+	},
+  }
 ],
