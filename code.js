@@ -31,8 +31,8 @@
   {
 	type: 'crt.MenuItem',
 	caption: 'DataGrid.RowToolbar.Delete',
-	icon: 'edit-row-action',
-	disabled: "$Items.PrimaryModelMode | crt.IsEqual : 'create'",
+	icon: 'delete-row-action',
+	// disabled: "$Items.PrimaryModelMode | crt.IsEqual : 'create'",
 	clicked: {
 		request: 'crt.DeleteRecordRequest',
 		params: {
